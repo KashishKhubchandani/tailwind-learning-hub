@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Moon+Dance&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components{
+    .img-gallery{
+        @apply w-80 hover:scale-110 transition duration-1000 hover:brightness-125 rounded border-2 border-blue-300 hover:border-2 hover:border-blue-100
+    }
+}
+
+/* @layer components {
+
+    /* .btn-primary{
+        @apply bg-blue-500 rounded text-white p-2 hover:bg-red-800
+    } */
+    /* .btn {
+        @apply border border-slate-400 rounded px-5 py-1.5 hover:bg-slate-100
+    }
+
+    .btn-primary {
+        @apply bg-blue-500 hover:bg-blue-600 text-white border-blue-500
+    }
+
+    .btn-success {
+        @apply bg-green-500 hover:bg-green-600 text-white border-green-500
+    }
+
+    .btn-secondary {
+        @apply bg-pink-500 hover:bg-pink-600 text-white border-pink-500
+    }
+
+    .btn-tertiary {
+        @apply bg-yellow-500 hover:bg-yellow-600 text-white border-yellow-500
+    }
+
+    .btn-danger {
+        @apply bg-slate-500 hover:bg-slate-600 text-white border-slate-500
+    }
+    .btn-warning {
+        @apply bg-cyan-500 hover:bg-cyan-600 text-white border-cyan-500
+    }
+    .btn-info {
+        @apply bg-black hover:bg-black text-white border-black
+    }
+
+} */
+
+/* .custom-container{
+    @apply bg-green-300;
+    height: --spacing(20);   
+}
+
+@media screen(md) {
+    body{
+        @apply bg-pink-400
+    }
+} */ 
+
+
+
+
+
+
+
+
+
+
+/* @layer base{
+    h1{
+        font-size: 50px;
+    }
+        h2{
+        font-size:40px;
+    }
+ } */
+
+/* @layer base{
+    h1{
+        @apply text-8xl;
+    }
+ } */
+
+/* @theme{
+    --breakpoint-sm:700px;
+    --breakpoint-md:900px;
+    --breakpoint-lg:1000px;
+    --breakpoint-small:300px;
+} */
+@theme{
+    --padding-10:100px;
+    --padding-1:50px;
+    --padding-c-50:150px;
+    --padding-wrapper:10px;
+    --margin-20:20px;
+    --height-1:40px;
+    --width-2:50px;
+    --size-5:200px;
+    --font-moonDance: "Moon Dance", "cursive"
+ }
